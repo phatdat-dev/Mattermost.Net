@@ -13,7 +13,7 @@
     <Description>Official .NET client library for Mattermost API</Description>
     <Copyright>2025 Datz</Copyright>
     <RootNamespace>Mattermost.Net</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\Mattermost.Net.xml</DocumentationFile>
     <RepositoryUrl>https://github.com/phatdat-dev/Mattermost.Net.git</RepositoryUrl>
     <PackageTags>mattermost;api;client;dotnet;nuget</PackageTags>
@@ -25,6 +25,7 @@
     <Nullable>annotations</Nullable>
     <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
     <LangVersion>latest</LangVersion>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
@@ -34,6 +35,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
   <ItemGroup>
   </ItemGroup>
