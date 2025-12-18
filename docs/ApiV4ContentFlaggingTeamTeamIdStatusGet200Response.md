@@ -1,0 +1,10 @@
+# MattermostClient.Net.Model.ApiV4ContentFlaggingTeamTeamIdStatusGet200Response
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Enabled** | **bool** | Indicates if content flagging is enabled for the team | [optional] 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
