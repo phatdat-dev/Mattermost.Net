@@ -59,13 +59,13 @@ body indicating the user's `login_id`, `password` and optionally the MFA
 depending on the system's configuration.
 
 ```bash
-curl -i -d '{\"login_id\":\"someone@nowhere.com\",\"password\":\"thisisabadpassword\"}' http://localhost:8065/api/v4/users/login
+curl -i -d '{"login_id":"someone@nowhere.com","password":"thisisabadpassword"}' http://localhost:8065/api/v4/users/login
 ```
 
 NOTE: If you're running cURL on windows, you will have to change the single quotes to double quotes, and escape the inner double quotes with backslash, like below:
 
 ```bash
-curl -i -d \"{\\\"login_id\\\":\\\"someone@nowhere.com\\\",\\\"password\\\":\\\"thisisabadpassword\\\"}\" http://localhost:8065/api/v4/users/login
+curl -i -d "{\\"login_id\\":\\"someone@nowhere.com\\",\\"password\\":\\"thisisabadpassword\\"}" http://localhost:8065/api/v4/users/login
 ```
 
 If successful, the response will contain a `Token` header and a user object in the body.
@@ -149,13 +149,12 @@ following JSON body:
 
 ```json
 {
-    \"id\": \"the.error.id\",
-    \"message\": \"Something went wrong\", // the reason for the error
-    \"request_id\": \"\", // the ID of the request
-    \"status_code\": 0, // the HTTP status code
-    \"is_oauth\": false // whether the error is OAuth specific
+  "id": "the.error.id",
+  "message": "Something went wrong", // the reason for the error
+  "request_id": "", // the ID of the request
+  "status_code": 0, // the HTTP status code
+  "is_oauth": false // whether the error is OAuth specific
 }
-
 ```
 
 ## WebSocket
@@ -172,10 +171,10 @@ To authenticate with an authentication challenge, first connect the WebSocket an
 
 ```json
 {
-  \"seq\": 1,
-  \"action\": \"authentication_challenge\",
-  \"data\": {
-    \"token\": \"mattermosttokengoeshere\"
+  "seq": 1,
+  "action": "authentication_challenge",
+  "data": {
+    "token": "mattermosttokengoeshere"
   }
 }
 ```
@@ -184,8 +183,8 @@ If successful, you will receive a standard OK response over the WebSocket connec
 
 ```json
 {
-  \"status\": \"OK\",
-  \"seq_reply\": 1
+  "status": "OK",
+  "seq_reply": 1
 }
 ```
 
@@ -199,21 +198,21 @@ Events on the WebSocket will have the form:
 
 ```json
 {
-  \"event\": \"hello\",
-  \"data\": {
-    \"server_version\": \"3.6.0.1451.1c38da627ebb4e3635677db6939e9195\"
+  "event": "hello",
+  "data": {
+    "server_version": "3.6.0.1451.1c38da627ebb4e3635677db6939e9195"
   },
-  \"broadcast\":{
-    \"omit_users\": null,
-    \"user_id\": \"ay5sq51sebfh58ktrce5ijtcwy\",
-    \"channel_id\": \"\",
-    \"team_id\": \"\"
+  "broadcast": {
+    "omit_users": null,
+    "user_id": "ay5sq51sebfh58ktrce5ijtcwy",
+    "channel_id": "",
+    "team_id": ""
   },
-  \"seq\": 0
+  "seq": 0
 }
 ```
 
-The `event` field indicates the event type, `data` contains any data relevant to the event and `broadcast` contains information about who the event was sent to. For example, the above example has `user_id` set to \"ay5sq51sebfh58ktrce5ijtcwy\" meaning that only the user with that ID received this event broadcast. The `omit_users` field can contain an array of user IDs that were specifically omitted from receiving the event.
+The `event` field indicates the event type, `data` contains any data relevant to the event and `broadcast` contains information about who the event was sent to. For example, the above example has `user_id` set to "ay5sq51sebfh58ktrce5ijtcwy" meaning that only the user with that ID received this event broadcast. The `omit_users` field can contain an array of user IDs that were specifically omitted from receiving the event.
 
 The list of Mattermost WebSocket events are:
 
@@ -268,11 +267,11 @@ Mattermost has some basic support for WebSocket APIs. A connected WebSocket can 
 
 ```json
 {
-  \"action\": \"user_typing\",
-  \"seq\": 2,
-  \"data\": {
-    \"channel_id\": \"nhze199c4j87ped4wannrjdt9c\",
-    \"parent_id\": \"\"
+  "action": "user_typing",
+  "seq": 2,
+  "data": {
+    "channel_id": "nhze199c4j87ped4wannrjdt9c",
+    "parent_id": ""
   }
 }
 ```
@@ -283,8 +282,8 @@ The `seq` or sequence number is set by the client and should be incremented with
 
 ```json
 {
-  \"status\": \"OK\",
-  \"seq_reply\": 2
+  "status": "OK",
+  "seq_reply": 2
 }
 ```
 
@@ -296,11 +295,11 @@ In the case of an error, the response would be:
 
 ```json
 {
-  \"status\": \"FAIL\",
-  \"seq_reply\": 2,
-  \"error\": {
-    \"id\": \"some.error.id.here\",
-    \"message\": \"Some error message here\"
+  "status": "FAIL",
+  "seq_reply": 2,
+  "error": {
+    "id": "some.error.id.here",
+    "message": "Some error message here"
   }
 }
 ```

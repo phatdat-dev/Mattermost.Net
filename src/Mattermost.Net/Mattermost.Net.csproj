@@ -1,24 +1,30 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo><!-- setting GenerateAssemblyInfo to false causes this bug https://github.com/dotnet/project-system/issues/3934 -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo><!-- setting GenerateAssemblyInfo to false
+    causes this bug https://github.com/dotnet/project-system/issues/3934 -->
     <TargetFramework>net9.0</TargetFramework>
-    <AssemblyName>Mattermost.Net</AssemblyName>
-    <PackageId>Mattermost.Net</PackageId>
+    <AssemblyName>MattermostClientw.Net</AssemblyName>
+    <PackageId>MattermostClient.Net</PackageId>
     <OutputType>Library</OutputType>
-    <Authors>OpenAPI</Authors>
-    <Company>OpenAPI</Company>
-    <AssemblyTitle>OpenAPI Library</AssemblyTitle>
-    <Description>A library generated from a OpenAPI doc</Description>
-    <Copyright>No Copyright</Copyright>
+    <Authors>Datz</Authors>
+    <Company>Datz</Company>
+    <AssemblyTitle>Mattermost .NET Client Library</AssemblyTitle>
+    <Description>Official .NET client library for Mattermost API</Description>
+    <Copyright>2025 Datz</Copyright>
     <RootNamespace>Mattermost.Net</RootNamespace>
     <Version>1.0.0</Version>
     <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\Mattermost.Net.xml</DocumentationFile>
-    <RepositoryUrl>https://github.com/GIT_USER_ID/GIT_REPO_ID.git</RepositoryUrl>
+    <RepositoryUrl>https://github.com/phatdat-dev/Mattermost.Net.git</RepositoryUrl>
+    <PackageTags>mattermost;api;client;dotnet;nuget</PackageTags>
+    <PackageProjectUrl>https://github.com/phatdat-dev/Mattermost.Net</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <RepositoryType>git</RepositoryType>
-    <PackageReleaseNotes>Minor update</PackageReleaseNotes>
+    <PackageReleaseNotes>Initial release</PackageReleaseNotes>
     <Nullable>annotations</Nullable>
     <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+    <LangVersion>latest</LangVersion>
   </PropertyGroup>
 
   <ItemGroup>
