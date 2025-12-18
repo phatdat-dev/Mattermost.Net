@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LDAPGroup
+# Mattermost.Net.Model.LDAPGroup
 A LDAP group
 
 ## Properties

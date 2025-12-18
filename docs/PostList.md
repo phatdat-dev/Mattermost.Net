@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostList
+# Mattermost.Net.Model.PostList
 
 ## Properties
 

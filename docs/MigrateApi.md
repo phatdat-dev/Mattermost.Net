@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.MigrateApi
+# Mattermost.Net.Api.MigrateApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Migrates accounts from one authentication provider to another. For example, you 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -118,9 +118,9 @@ Migrates accounts from one authentication provider to another. For example, you 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

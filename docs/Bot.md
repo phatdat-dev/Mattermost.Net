@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Bot
+# Mattermost.Net.Model.Bot
 A bot account
 
 ## Properties

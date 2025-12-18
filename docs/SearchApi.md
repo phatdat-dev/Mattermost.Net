@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.SearchApi
+# Mattermost.Net.Api.SearchApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Search for files in a team based on file name, extention and file content (if fi
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -133,9 +133,9 @@ Search for files in the teams of the current user based on file name, extention 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ExpressionError
+# Mattermost.Net.Model.ExpressionError
 
 ## Properties
 

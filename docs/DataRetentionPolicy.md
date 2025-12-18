@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.DataRetentionPolicy
+# Mattermost.Net.Model.DataRetentionPolicy
 
 ## Properties
 

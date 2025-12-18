@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GroupWithSchemeAdmin
+# Mattermost.Net.Model.GroupWithSchemeAdmin
 group augmented with scheme admin information
 
 ## Properties

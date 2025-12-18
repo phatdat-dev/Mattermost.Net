@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserTermsOfService
+# Mattermost.Net.Model.UserTermsOfService
 
 ## Properties
 

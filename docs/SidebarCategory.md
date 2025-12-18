@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SidebarCategory
+# Mattermost.Net.Model.SidebarCategory
 User's sidebar category
 
 ## Properties

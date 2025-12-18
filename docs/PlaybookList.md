@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PlaybookList
+# Mattermost.Net.Model.PlaybookList
 
 ## Properties
 

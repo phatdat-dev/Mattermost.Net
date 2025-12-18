@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigGitLabSettings
+# Mattermost.Net.Model.EnvironmentConfigGitLabSettings
 
 ## Properties
 

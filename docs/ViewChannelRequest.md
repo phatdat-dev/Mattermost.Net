@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ViewChannelRequest
+# Mattermost.Net.Model.ViewChannelRequest
 
 ## Properties
 

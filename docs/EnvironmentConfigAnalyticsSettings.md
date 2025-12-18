@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigAnalyticsSettings
+# Mattermost.Net.Model.EnvironmentConfigAnalyticsSettings
 
 ## Properties
 

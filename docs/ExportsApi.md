@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.ExportsApi
+# Mattermost.Net.Api.ExportsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -21,9 +21,9 @@ Deletes an export file.   __Minimum server version__: 5.33  ##### Permissions  M
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -118,9 +118,9 @@ Downloads an export file.   __Minimum server version__: 5.33  ##### Permissions 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -216,9 +216,9 @@ Lists all available export files. __Minimum server version__: 5.33 ##### Permiss
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

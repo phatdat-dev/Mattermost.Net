@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PlaybookRunList
+# Mattermost.Net.Model.PlaybookRunList
 
 ## Properties
 

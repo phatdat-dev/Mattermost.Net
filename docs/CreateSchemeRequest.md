@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateSchemeRequest
+# Mattermost.Net.Model.CreateSchemeRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigEmailSettings
+# Mattermost.Net.Model.ConfigEmailSettings
 
 ## Properties
 

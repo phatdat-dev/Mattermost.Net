@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.InviteGuestsToTeamRequest
+# Mattermost.Net.Model.InviteGuestsToTeamRequest
 
 ## Properties
 

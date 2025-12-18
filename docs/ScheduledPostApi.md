@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.ScheduledPostApi
+# Mattermost.Net.Api.ScheduledPostApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -22,9 +22,9 @@ Creates a scheduled post ##### Permissions Must have `create_post` permission fo
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -124,9 +124,9 @@ Delete a scheduled post __Minimum server version__: 10.3
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -226,9 +226,9 @@ Get user-team scheduled posts ##### Permissions Must have `view_team` permission
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -328,9 +328,9 @@ Updates a scheduled post ##### Permissions Must have `create_post` permission fo
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

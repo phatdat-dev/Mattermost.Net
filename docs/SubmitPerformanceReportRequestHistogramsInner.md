@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SubmitPerformanceReportRequestHistogramsInner
+# Mattermost.Net.Model.SubmitPerformanceReportRequestHistogramsInner
 
 ## Properties
 

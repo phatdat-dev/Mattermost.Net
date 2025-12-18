@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PlaybookRunMetadata
+# Mattermost.Net.Model.PlaybookRunMetadata
 
 ## Properties
 

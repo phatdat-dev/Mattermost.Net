@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SlackAttachment
+# Mattermost.Net.Model.SlackAttachment
 
 ## Properties
 

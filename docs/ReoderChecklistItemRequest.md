@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ReoderChecklistItemRequest
+# Mattermost.Net.Model.ReoderChecklistItemRequest
 
 ## Properties
 

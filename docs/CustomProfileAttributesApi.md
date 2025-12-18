@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.CustomProfileAttributesApi
+# Mattermost.Net.Api.CustomProfileAttributesApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -26,9 +26,9 @@ Create a new Custom Profile Attribute field on the system.  _This endpoint is ex
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -127,9 +127,9 @@ Marks a Custom Profile Attribute field and all its values as deleted.  _This end
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -228,9 +228,9 @@ Get the property group used for Custom Profile Attributes.  __Minimum server ver
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -323,9 +323,9 @@ List all the Custom Profile Attributes fields.  _This endpoint is experimental._
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -417,9 +417,9 @@ List all the Custom Profile Attributes values for specified user.  _This endpoin
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -514,9 +514,9 @@ Partially update a Custom Profile Attribute field by providing only the fields y
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -617,9 +617,9 @@ Partially update a set of values on the requester's Custom Profile Attribute fie
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -718,9 +718,9 @@ Update Custom Profile Attribute field values for a specific user.  _This endpoin
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ClientRegistrationResponse
+# Mattermost.Net.Model.ClientRegistrationResponse
 OAuth 2.0 Dynamic Client Registration response as defined in RFC 7591
 
 ## Properties

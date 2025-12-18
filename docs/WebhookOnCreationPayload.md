@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.WebhookOnCreationPayload
+# Mattermost.Net.Model.WebhookOnCreationPayload
 
 ## Properties
 

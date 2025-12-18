@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.FileInfo
+# Mattermost.Net.Model.FileInfo
 
 ## Properties
 

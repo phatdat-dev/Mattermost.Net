@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetPostsForReporting200ResponseNextCursor
+# Mattermost.Net.Model.GetPostsForReporting200ResponseNextCursor
 Opaque cursor for retrieving the next page. If null, there are no more pages. Pass the cursor string from this object in the next request. 
 
 ## Properties

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RemoteCluster
+# Mattermost.Net.Model.RemoteCluster
 
 ## Properties
 

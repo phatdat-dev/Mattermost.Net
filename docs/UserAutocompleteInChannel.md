@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserAutocompleteInChannel
+# Mattermost.Net.Model.UserAutocompleteInChannel
 
 ## Properties
 

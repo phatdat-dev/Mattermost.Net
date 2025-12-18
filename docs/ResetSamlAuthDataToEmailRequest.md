@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ResetSamlAuthDataToEmailRequest
+# Mattermost.Net.Model.ResetSamlAuthDataToEmailRequest
 
 ## Properties
 

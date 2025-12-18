@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.PlaybookAutofollowsApi
+# Mattermost.Net.Api.PlaybookAutofollowsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -17,9 +17,9 @@ Get the list of followers' user IDs of a playbook
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

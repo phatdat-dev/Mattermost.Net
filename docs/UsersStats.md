@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UsersStats
+# Mattermost.Net.Model.UsersStats
 
 ## Properties
 

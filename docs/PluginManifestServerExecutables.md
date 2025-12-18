@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PluginManifestServerExecutables
+# Mattermost.Net.Model.PluginManifestServerExecutables
 Paths to executable binaries, specifying multiple entry points for different platforms when bundled together in a single plugin.
 
 ## Properties

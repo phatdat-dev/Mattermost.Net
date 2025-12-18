@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.WebhookOnStatusUpdatePayload
+# Mattermost.Net.Model.WebhookOnStatusUpdatePayload
 
 ## Properties
 

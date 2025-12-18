@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelBookmark
+# Mattermost.Net.Model.ChannelBookmark
 
 ## Properties
 

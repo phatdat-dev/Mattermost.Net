@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GlobalDataRetentionPolicy
+# Mattermost.Net.Model.GlobalDataRetentionPolicy
 
 ## Properties
 

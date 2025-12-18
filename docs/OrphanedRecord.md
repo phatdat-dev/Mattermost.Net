@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OrphanedRecord
+# Mattermost.Net.Model.OrphanedRecord
 an object containing information about an orphaned record.
 
 ## Properties

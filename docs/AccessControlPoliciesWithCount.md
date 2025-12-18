@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AccessControlPoliciesWithCount
+# Mattermost.Net.Model.AccessControlPoliciesWithCount
 
 ## Properties
 

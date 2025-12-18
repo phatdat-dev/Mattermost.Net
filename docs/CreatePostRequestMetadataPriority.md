@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePostRequestMetadataPriority
+# Mattermost.Net.Model.CreatePostRequestMetadataPriority
 An object containing the post's priority properties
 
 ## Properties

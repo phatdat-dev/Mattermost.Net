@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateRemoteClusterRequest
+# Mattermost.Net.Model.CreateRemoteClusterRequest
 
 ## Properties
 

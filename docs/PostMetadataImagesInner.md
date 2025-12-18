@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostMetadataImagesInner
+# Mattermost.Net.Model.PostMetadataImagesInner
 
 ## Properties
 

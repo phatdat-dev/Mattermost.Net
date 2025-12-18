@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PublishUserTypingRequest
+# Mattermost.Net.Model.PublishUserTypingRequest
 
 ## Properties
 

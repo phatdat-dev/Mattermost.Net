@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateChannelPrivacyRequest
+# Mattermost.Net.Model.UpdateChannelPrivacyRequest
 
 ## Properties
 

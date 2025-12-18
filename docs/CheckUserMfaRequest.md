@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CheckUserMfaRequest
+# Mattermost.Net.Model.CheckUserMfaRequest
 
 ## Properties
 

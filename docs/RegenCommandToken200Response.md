@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RegenCommandToken200Response
+# Mattermost.Net.Model.RegenCommandToken200Response
 
 ## Properties
 

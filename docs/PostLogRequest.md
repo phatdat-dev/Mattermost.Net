@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostLogRequest
+# Mattermost.Net.Model.PostLogRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UploadFile201Response
+# Mattermost.Net.Model.UploadFile201Response
 
 ## Properties
 

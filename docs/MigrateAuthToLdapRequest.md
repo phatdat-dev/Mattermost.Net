@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MigrateAuthToLdapRequest
+# Mattermost.Net.Model.MigrateAuthToLdapRequest
 
 ## Properties
 

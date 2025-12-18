@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetRedirectLocation200Response
+# Mattermost.Net.Model.GetRedirectLocation200Response
 
 ## Properties
 

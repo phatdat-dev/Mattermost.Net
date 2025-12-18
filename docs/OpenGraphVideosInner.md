@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphVideosInner
+# Mattermost.Net.Model.OpenGraphVideosInner
 Video object used in OpenGraph metadata of a webpage
 
 ## Properties

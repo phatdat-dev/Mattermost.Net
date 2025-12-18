@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserReport
+# Mattermost.Net.Model.UserReport
 
 ## Properties
 

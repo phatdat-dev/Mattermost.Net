@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.InstallMarketplacePluginRequest
+# Mattermost.Net.Model.InstallMarketplacePluginRequest
 
 ## Properties
 

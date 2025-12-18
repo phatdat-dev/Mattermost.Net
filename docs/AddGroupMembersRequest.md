@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AddGroupMembersRequest
+# Mattermost.Net.Model.AddGroupMembersRequest
 An object containing the user ids of the members to add.
 
 ## Properties

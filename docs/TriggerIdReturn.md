@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.TriggerIdReturn
+# Mattermost.Net.Model.TriggerIdReturn
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AccessControlPolicyTestResponse
+# Mattermost.Net.Model.AccessControlPolicyTestResponse
 
 ## Properties
 

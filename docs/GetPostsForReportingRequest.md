@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetPostsForReportingRequest
+# Mattermost.Net.Model.GetPostsForReportingRequest
 
 ## Properties
 

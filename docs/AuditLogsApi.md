@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.AuditLogsApi
+# Mattermost.Net.Api.AuditLogsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Upload the certificate to be used for TLS verification with the audit log servic
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -123,9 +123,9 @@ Delete the current certificate being used with the audit log service.  ##### Per
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

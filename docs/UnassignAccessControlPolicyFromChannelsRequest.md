@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UnassignAccessControlPolicyFromChannelsRequest
+# Mattermost.Net.Model.UnassignAccessControlPolicyFromChannelsRequest
 
 ## Properties
 

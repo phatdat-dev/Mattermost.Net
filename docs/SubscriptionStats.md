@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SubscriptionStats
+# Mattermost.Net.Model.SubscriptionStats
 
 ## Properties
 

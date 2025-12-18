@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpgradeToEnterpriseStatus200Response
+# Mattermost.Net.Model.UpgradeToEnterpriseStatus200Response
 
 ## Properties
 

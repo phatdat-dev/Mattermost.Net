@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ReorderPlaybookPropertyFieldsRequest
+# Mattermost.Net.Model.ReorderPlaybookPropertyFieldsRequest
 
 ## Properties
 

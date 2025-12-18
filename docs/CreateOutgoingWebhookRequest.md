@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateOutgoingWebhookRequest
+# Mattermost.Net.Model.CreateOutgoingWebhookRequest
 
 ## Properties
 

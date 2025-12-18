@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PatchRoleRequest
+# Mattermost.Net.Model.PatchRoleRequest
 
 ## Properties
 

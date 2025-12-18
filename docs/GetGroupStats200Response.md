@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetGroupStats200Response
+# Mattermost.Net.Model.GetGroupStats200Response
 
 ## Properties
 

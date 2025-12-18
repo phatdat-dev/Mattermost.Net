@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ImportTeam200Response
+# Mattermost.Net.Model.ImportTeam200Response
 
 ## Properties
 

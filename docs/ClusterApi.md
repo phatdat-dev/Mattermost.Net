@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.ClusterApi
+# Mattermost.Net.Api.ClusterApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -19,9 +19,9 @@ Get a list of all healthy nodes, including local information and status of each 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

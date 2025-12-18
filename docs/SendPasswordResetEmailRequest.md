@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SendPasswordResetEmailRequest
+# Mattermost.Net.Model.SendPasswordResetEmailRequest
 
 ## Properties
 

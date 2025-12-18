@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GenerateMfaSecret200Response
+# Mattermost.Net.Model.GenerateMfaSecret200Response
 
 ## Properties
 

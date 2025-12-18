@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.DeleteGroupMembersRequest
+# Mattermost.Net.Model.DeleteGroupMembersRequest
 An object containing the user ids of the members to remove.
 
 ## Properties

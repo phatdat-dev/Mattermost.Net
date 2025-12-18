@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.PermissionsApi
+# Mattermost.Net.Api.PermissionsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -19,9 +19,9 @@ Returns all the ancillary permissions for the corresponding system console subse
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

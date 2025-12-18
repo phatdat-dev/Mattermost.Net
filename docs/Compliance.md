@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Compliance
+# Mattermost.Net.Model.Compliance
 
 ## Properties
 

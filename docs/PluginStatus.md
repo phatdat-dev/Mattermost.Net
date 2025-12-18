@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PluginStatus
+# Mattermost.Net.Model.PluginStatus
 
 ## Properties
 

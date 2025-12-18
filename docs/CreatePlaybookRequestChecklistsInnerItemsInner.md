@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePlaybookRequestChecklistsInnerItemsInner
+# Mattermost.Net.Model.CreatePlaybookRequestChecklistsInnerItemsInner
 
 ## Properties
 

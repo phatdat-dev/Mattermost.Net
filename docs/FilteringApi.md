@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.FilteringApi
+# Mattermost.Net.Api.FilteringApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -21,9 +21,9 @@ Adjust IP Filters applied to the workspace __Minimum server version__: 9.1 __Not
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -122,9 +122,9 @@ Retrieve a list of IP filters applied to the workspace __Minimum server version_
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -218,9 +218,9 @@ Retrieve your current IP address as seen by the workspace __Minimum server versi
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ServerBusy
+# Mattermost.Net.Model.ServerBusy
 
 ## Properties
 

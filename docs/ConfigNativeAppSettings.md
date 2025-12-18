@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigNativeAppSettings
+# Mattermost.Net.Model.ConfigNativeAppSettings
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Group
+# Mattermost.Net.Model.Group
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserThread
+# Mattermost.Net.Model.UserThread
 a thread that user is following
 
 ## Properties

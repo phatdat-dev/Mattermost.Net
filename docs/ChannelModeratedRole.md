@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelModeratedRole
+# Mattermost.Net.Model.ChannelModeratedRole
 
 ## Properties
 

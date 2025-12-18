@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AccessControlPolicyCursor
+# Mattermost.Net.Model.AccessControlPolicyCursor
 
 ## Properties
 

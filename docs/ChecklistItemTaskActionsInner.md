@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChecklistItemTaskActionsInner
+# Mattermost.Net.Model.ChecklistItemTaskActionsInner
 
 ## Properties
 

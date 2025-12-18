@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PatchCPAFieldRequestAttrsOptionsInner
+# Mattermost.Net.Model.PatchCPAFieldRequestAttrsOptionsInner
 
 ## Properties
 

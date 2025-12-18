@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Emoji
+# Mattermost.Net.Model.Emoji
 
 ## Properties
 

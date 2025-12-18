@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserAccessToken
+# Mattermost.Net.Model.UserAccessToken
 
 ## Properties
 

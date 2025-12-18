@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SubmitPerformanceReportRequest
+# Mattermost.Net.Model.SubmitPerformanceReportRequest
 
 ## Properties
 

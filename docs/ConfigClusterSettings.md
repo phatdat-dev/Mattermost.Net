@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigClusterSettings
+# Mattermost.Net.Model.ConfigClusterSettings
 
 ## Properties
 

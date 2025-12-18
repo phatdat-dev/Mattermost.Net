@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CheckAccessControlPolicyExpressionRequest
+# Mattermost.Net.Model.CheckAccessControlPolicyExpressionRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ReviewerSettings
+# Mattermost.Net.Model.ReviewerSettings
 
 ## Properties
 

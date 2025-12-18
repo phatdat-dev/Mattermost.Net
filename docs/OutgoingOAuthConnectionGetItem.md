@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OutgoingOAuthConnectionGetItem
+# Mattermost.Net.Model.OutgoingOAuthConnectionGetItem
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateUserPasswordRequest
+# Mattermost.Net.Model.UpdateUserPasswordRequest
 
 ## Properties
 

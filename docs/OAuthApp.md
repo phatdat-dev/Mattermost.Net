@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OAuthApp
+# Mattermost.Net.Model.OAuthApp
 
 ## Properties
 

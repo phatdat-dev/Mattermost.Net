@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePostRequestMetadata
+# Mattermost.Net.Model.CreatePostRequestMetadata
 A JSON object to add post metadata, e.g the post's priority
 
 ## Properties

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.NextStageDialogRequest
+# Mattermost.Net.Model.NextStageDialogRequest
 
 ## Properties
 

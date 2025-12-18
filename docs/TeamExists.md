@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.TeamExists
+# Mattermost.Net.Model.TeamExists
 
 ## Properties
 

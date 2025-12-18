@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.TeamsLimits
+# Mattermost.Net.Model.TeamsLimits
 
 ## Properties
 

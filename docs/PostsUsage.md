@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostsUsage
+# Mattermost.Net.Model.PostsUsage
 
 ## Properties
 

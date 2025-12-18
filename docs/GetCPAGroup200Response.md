@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetCPAGroup200Response
+# Mattermost.Net.Model.GetCPAGroup200Response
 
 ## Properties
 

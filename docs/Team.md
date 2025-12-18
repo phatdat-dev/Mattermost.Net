@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Team
+# Mattermost.Net.Model.Team
 
 ## Properties
 

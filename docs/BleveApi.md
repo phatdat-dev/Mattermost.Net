@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.BleveApi
+# Mattermost.Net.Api.BleveApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -19,9 +19,9 @@ Deletes all Bleve indexes and their contents. After calling this endpoint, it is
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MoveThreadRequest
+# Mattermost.Net.Model.MoveThreadRequest
 
 ## Properties
 

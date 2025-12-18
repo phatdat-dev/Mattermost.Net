@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Session
+# Mattermost.Net.Model.Session
 
 ## Properties
 

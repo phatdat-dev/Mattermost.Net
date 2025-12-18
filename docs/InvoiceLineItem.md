@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.InvoiceLineItem
+# Mattermost.Net.Model.InvoiceLineItem
 
 ## Properties
 

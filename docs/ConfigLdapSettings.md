@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigLdapSettings
+# Mattermost.Net.Model.ConfigLdapSettings
 
 ## Properties
 

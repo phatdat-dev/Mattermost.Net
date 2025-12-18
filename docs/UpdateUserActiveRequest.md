@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateUserActiveRequest
+# Mattermost.Net.Model.UpdateUserActiveRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.NewTeamMember
+# Mattermost.Net.Model.NewTeamMember
 
 ## Properties
 

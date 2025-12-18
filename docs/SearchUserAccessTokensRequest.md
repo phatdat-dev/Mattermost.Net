@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchUserAccessTokensRequest
+# Mattermost.Net.Model.SearchUserAccessTokensRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OwnerInfo
+# Mattermost.Net.Model.OwnerInfo
 
 ## Properties
 

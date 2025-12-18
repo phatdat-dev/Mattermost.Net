@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.IntegrityCheckResult
+# Mattermost.Net.Model.IntegrityCheckResult
 an object with the result of the integrity check.
 
 ## Properties

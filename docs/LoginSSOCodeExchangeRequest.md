@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LoginSSOCodeExchangeRequest
+# Mattermost.Net.Model.LoginSSOCodeExchangeRequest
 
 ## Properties
 

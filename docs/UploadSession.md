@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UploadSession
+# Mattermost.Net.Model.UploadSession
 an object containing information used to keep track of a file upload.
 
 ## Properties

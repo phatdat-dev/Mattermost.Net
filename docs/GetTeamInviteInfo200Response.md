@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetTeamInviteInfo200Response
+# Mattermost.Net.Model.GetTeamInviteInfo200Response
 
 ## Properties
 

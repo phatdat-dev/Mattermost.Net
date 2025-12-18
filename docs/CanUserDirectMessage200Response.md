@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CanUserDirectMessage200Response
+# Mattermost.Net.Model.CanUserDirectMessage200Response
 
 ## Properties
 

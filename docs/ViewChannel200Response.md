@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ViewChannel200Response
+# Mattermost.Net.Model.ViewChannel200Response
 
 ## Properties
 

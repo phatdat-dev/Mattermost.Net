@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateBotRequest
+# Mattermost.Net.Model.CreateBotRequest
 
 ## Properties
 

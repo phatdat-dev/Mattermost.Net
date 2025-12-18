@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchEmojiRequest
+# Mattermost.Net.Model.SearchEmojiRequest
 
 ## Properties
 

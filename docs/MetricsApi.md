@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.MetricsApi
+# Mattermost.Net.Api.MetricsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -19,9 +19,9 @@ Uploads client performance measurements to the server as part of the Client Perf
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

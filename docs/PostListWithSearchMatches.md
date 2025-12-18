@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostListWithSearchMatches
+# Mattermost.Net.Model.PostListWithSearchMatches
 
 ## Properties
 

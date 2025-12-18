@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SharedChannelRemote
+# Mattermost.Net.Model.SharedChannelRemote
 
 ## Properties
 

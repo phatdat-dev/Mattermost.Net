@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.IntegrationsLimits
+# Mattermost.Net.Model.IntegrationsLimits
 
 ## Properties
 

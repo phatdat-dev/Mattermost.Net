@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RevokeUserAccessTokenRequest
+# Mattermost.Net.Model.RevokeUserAccessTokenRequest
 
 ## Properties
 

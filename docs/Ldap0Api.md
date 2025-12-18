@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.LdapApi
+# Mattermost.Net.Api.LdapApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Returns a list of LDAP groups
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -125,9 +125,9 @@ Link a LDAP group
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

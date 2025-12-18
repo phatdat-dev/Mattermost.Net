@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigLogSettings
+# Mattermost.Net.Model.EnvironmentConfigLogSettings
 
 ## Properties
 

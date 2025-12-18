@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.QueryExpressionParams
+# Mattermost.Net.Model.QueryExpressionParams
 
 ## Properties
 

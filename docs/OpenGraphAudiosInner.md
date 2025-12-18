@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphAudiosInner
+# Mattermost.Net.Model.OpenGraphAudiosInner
 Audio object used in OpenGraph metadata of a webpage
 
 ## Properties

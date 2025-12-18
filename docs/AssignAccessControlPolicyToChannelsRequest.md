@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AssignAccessControlPolicyToChannelsRequest
+# Mattermost.Net.Model.AssignAccessControlPolicyToChannelsRequest
 
 ## Properties
 

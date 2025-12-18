@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MigrateIdLdapRequest
+# Mattermost.Net.Model.MigrateIdLdapRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AutocompleteSuggestion
+# Mattermost.Net.Model.AutocompleteSuggestion
 
 ## Properties
 

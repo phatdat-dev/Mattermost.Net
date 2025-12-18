@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.DataRetentionPolicyForChannel
+# Mattermost.Net.Model.DataRetentionPolicyForChannel
 
 ## Properties
 

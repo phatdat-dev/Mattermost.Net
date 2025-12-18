@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.ImportsApi
+# Mattermost.Net.Api.ImportsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Deletes an import file.   __Minimum server version__: 5.31  ##### Permissions  M
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -117,9 +117,9 @@ Lists all available import files.  __Minimum server version__: 5.31 ##### Permis
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

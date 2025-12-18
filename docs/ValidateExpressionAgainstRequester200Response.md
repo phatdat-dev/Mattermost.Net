@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ValidateExpressionAgainstRequester200Response
+# Mattermost.Net.Model.ValidateExpressionAgainstRequester200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CheckUserMfa200Response
+# Mattermost.Net.Model.CheckUserMfa200Response
 
 ## Properties
 

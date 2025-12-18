@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConditionExprV1
+# Mattermost.Net.Model.ConditionExprV1
 A logical condition expression that can combine multiple conditions using AND/OR operators, or perform field comparisons using Is/IsNot operators.
 
 ## Properties

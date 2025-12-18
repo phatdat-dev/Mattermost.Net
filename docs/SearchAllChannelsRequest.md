@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchAllChannelsRequest
+# Mattermost.Net.Model.SearchAllChannelsRequest
 
 ## Properties
 

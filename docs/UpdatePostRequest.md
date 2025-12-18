@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdatePostRequest
+# Mattermost.Net.Model.UpdatePostRequest
 
 ## Properties
 

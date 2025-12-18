@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Role
+# Mattermost.Net.Model.Role
 
 ## Properties
 

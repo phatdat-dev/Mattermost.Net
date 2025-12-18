@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SidebarCategoryWithChannels
+# Mattermost.Net.Model.SidebarCategoryWithChannels
 User's sidebar category with it's channels
 
 ## Properties

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.TeamMap
+# Mattermost.Net.Model.TeamMap
 A mapping of teamIds to teams.
 
 ## Properties

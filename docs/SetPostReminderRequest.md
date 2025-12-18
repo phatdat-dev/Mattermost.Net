@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SetPostReminderRequest
+# Mattermost.Net.Model.SetPostReminderRequest
 
 ## Properties
 

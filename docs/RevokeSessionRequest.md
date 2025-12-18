@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RevokeSessionRequest
+# Mattermost.Net.Model.RevokeSessionRequest
 
 ## Properties
 

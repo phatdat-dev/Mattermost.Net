@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenInteractiveDialogRequestDialog
+# Mattermost.Net.Model.OpenInteractiveDialogRequestDialog
 Post object to create
 
 ## Properties

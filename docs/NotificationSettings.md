@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.NotificationSettings
+# Mattermost.Net.Model.NotificationSettings
 
 ## Properties
 

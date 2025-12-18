@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.KnownUsers
+# Mattermost.Net.Model.KnownUsers
 
 ## Properties
 

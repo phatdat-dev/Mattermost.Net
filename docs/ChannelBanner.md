@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelBanner
+# Mattermost.Net.Model.ChannelBanner
 
 ## Properties
 

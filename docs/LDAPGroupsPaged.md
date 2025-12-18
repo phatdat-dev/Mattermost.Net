@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LDAPGroupsPaged
+# Mattermost.Net.Model.LDAPGroupsPaged
 A paged list of LDAP groups
 
 ## Properties

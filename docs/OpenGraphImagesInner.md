@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphImagesInner
+# Mattermost.Net.Model.OpenGraphImagesInner
 Image object used in OpenGraph metadata of a webpage
 
 ## Properties

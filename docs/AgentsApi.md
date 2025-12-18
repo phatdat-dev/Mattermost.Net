@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.AgentsApi
+# Mattermost.Net.Api.AgentsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Retrieve all available agents from the plugin's bridge API. If a user ID is prov
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -115,9 +115,9 @@ Retrieve all available LLM services from the plugin's bridge API. If a user ID i
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

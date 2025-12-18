@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePostEphemeralRequestPost
+# Mattermost.Net.Model.CreatePostEphemeralRequestPost
 Post object to create
 
 ## Properties

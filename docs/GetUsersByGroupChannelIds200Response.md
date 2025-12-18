@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetUsersByGroupChannelIds200Response
+# Mattermost.Net.Model.GetUsersByGroupChannelIds200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ItemRenameRequest
+# Mattermost.Net.Model.ItemRenameRequest
 
 ## Properties
 

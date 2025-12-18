@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetDataRetentionPoliciesCount200Response
+# Mattermost.Net.Model.GetDataRetentionPoliciesCount200Response
 
 ## Properties
 

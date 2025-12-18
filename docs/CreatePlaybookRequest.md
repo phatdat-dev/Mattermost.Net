@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePlaybookRequest
+# Mattermost.Net.Model.CreatePlaybookRequest
 
 ## Properties
 

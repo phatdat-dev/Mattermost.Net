@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PropertyField
+# Mattermost.Net.Model.PropertyField
 
 ## Properties
 

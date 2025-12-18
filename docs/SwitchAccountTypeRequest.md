@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SwitchAccountTypeRequest
+# Mattermost.Net.Model.SwitchAccountTypeRequest
 
 ## Properties
 

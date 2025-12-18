@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GroupSyncableChannels
+# Mattermost.Net.Model.GroupSyncableChannels
 
 ## Properties
 

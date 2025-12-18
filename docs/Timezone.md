@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Timezone
+# Mattermost.Net.Model.Timezone
 
 ## Properties
 

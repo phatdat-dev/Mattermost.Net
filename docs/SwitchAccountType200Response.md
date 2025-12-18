@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SwitchAccountType200Response
+# Mattermost.Net.Model.SwitchAccountType200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AddChannelMemberRequest
+# Mattermost.Net.Model.AddChannelMemberRequest
 
 ## Properties
 

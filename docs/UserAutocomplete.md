@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserAutocomplete
+# Mattermost.Net.Model.UserAutocomplete
 
 ## Properties
 

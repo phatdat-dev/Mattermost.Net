@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AddOn
+# Mattermost.Net.Model.AddOn
 
 ## Properties
 

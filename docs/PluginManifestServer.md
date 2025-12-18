@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PluginManifestServer
+# Mattermost.Net.Model.PluginManifestServer
 
 ## Properties
 

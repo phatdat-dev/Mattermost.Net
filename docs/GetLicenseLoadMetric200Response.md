@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetLicenseLoadMetric200Response
+# Mattermost.Net.Model.GetLicenseLoadMetric200Response
 
 ## Properties
 

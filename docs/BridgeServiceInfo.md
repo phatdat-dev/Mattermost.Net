@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.BridgeServiceInfo
+# Mattermost.Net.Model.BridgeServiceInfo
 
 ## Properties
 

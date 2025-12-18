@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MessagesLimits
+# Mattermost.Net.Model.MessagesLimits
 
 ## Properties
 

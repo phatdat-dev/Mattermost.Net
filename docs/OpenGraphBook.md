@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphBook
+# Mattermost.Net.Model.OpenGraphBook
 Book object used in OpenGraph metadata of a webpage, if type is book
 
 ## Properties

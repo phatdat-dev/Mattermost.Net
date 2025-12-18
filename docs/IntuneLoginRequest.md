@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.IntuneLoginRequest
+# Mattermost.Net.Model.IntuneLoginRequest
 Request body for Microsoft Intune MAM authentication using Azure AD/Entra ID access token
 
 ## Properties

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ClusterInfo
+# Mattermost.Net.Model.ClusterInfo
 
 ## Properties
 

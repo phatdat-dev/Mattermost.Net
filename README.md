@@ -1,4 +1,4 @@
-# MattermostClient.Net - the C# library for the Mattermost API
+# Mattermost.Net - the C# library for the Mattermost API
 
 The Mattermost Web Services API enables Mattermost clients and third-party applications to interact with Mattermost servers.
 
@@ -388,9 +388,9 @@ Run the following command to generate the DLL
 Then include the DLL (under the `bin` folder) in the C# project, and use the namespaces:
 
 ```csharp
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 ```
 
 <a id="packaging"></a>
@@ -402,7 +402,7 @@ A `.nuspec` is included with the project. You can follow the Nuget quickstart to
 This `.nuspec` uses placeholders from the `.csproj`, so build the `.csproj` directly:
 
 ```
-nuget pack -Build -OutputDirectory out MattermostClient.Net.csproj
+nuget pack -Build -OutputDirectory out Mattermost.Net.csproj
 ```
 
 Then, publish to a [local feed](https://docs.microsoft.com/en-us/nuget/hosting-packages/local-feeds) or [other host](https://docs.microsoft.com/en-us/nuget/hosting-packages/overview) and consume the new package via Nuget as usual.
@@ -456,9 +456,9 @@ services.AddHttpClient<YourApiClass>(httpClient =>
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -1543,7 +1543,7 @@ Authentication schemes defined for the API:
 
 - **Type**: Bearer Authentication
 
-# Generating the Client
+# Generate script
 
 ```bash
 openapi-generator-cli generate \
@@ -1553,7 +1553,7 @@ openapi-generator-cli generate \
   --library httpclient \
   --skip-validate-spec \
   --additional-properties \
-packageName=MattermostClient.Net,\
+packageName=Mattermost.Net,\
 targetFramework=net9.0,\
 netCoreProjectFile=true,\
 nullableReferenceTypes=true

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.VisualExpression
+# Mattermost.Net.Model.VisualExpression
 
 ## Properties
 

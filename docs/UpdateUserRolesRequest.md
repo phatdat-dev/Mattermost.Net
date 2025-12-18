@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateUserRolesRequest
+# Mattermost.Net.Model.UpdateUserRolesRequest
 
 ## Properties
 

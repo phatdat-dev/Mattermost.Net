@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AllowedIPRange
+# Mattermost.Net.Model.AllowedIPRange
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AccessControlFieldsAutocompleteResponseFieldsInner
+# Mattermost.Net.Model.AccessControlFieldsAutocompleteResponseFieldsInner
 
 ## Properties
 

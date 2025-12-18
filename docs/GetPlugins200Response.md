@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetPlugins200Response
+# Mattermost.Net.Model.GetPlugins200Response
 
 ## Properties
 

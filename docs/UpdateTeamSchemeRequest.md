@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateTeamSchemeRequest
+# Mattermost.Net.Model.UpdateTeamSchemeRequest
 
 ## Properties
 

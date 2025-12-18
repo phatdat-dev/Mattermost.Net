@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostMetadata
+# Mattermost.Net.Model.PostMetadata
 Additional information used to display a post.
 
 ## Properties

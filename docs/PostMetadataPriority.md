@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostMetadataPriority
+# Mattermost.Net.Model.PostMetadataPriority
 Post priority set for this post. This field will be null if no priority metadata has been set. 
 
 ## Properties

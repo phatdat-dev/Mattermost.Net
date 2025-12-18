@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AgentsResponse
+# Mattermost.Net.Model.AgentsResponse
 
 ## Properties
 

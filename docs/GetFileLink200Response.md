@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetFileLink200Response
+# Mattermost.Net.Model.GetFileLink200Response
 
 ## Properties
 

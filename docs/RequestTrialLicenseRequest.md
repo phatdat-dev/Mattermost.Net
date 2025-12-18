@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RequestTrialLicenseRequest
+# Mattermost.Net.Model.RequestTrialLicenseRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchGroupChannelsRequest
+# Mattermost.Net.Model.SearchGroupChannelsRequest
 
 ## Properties
 

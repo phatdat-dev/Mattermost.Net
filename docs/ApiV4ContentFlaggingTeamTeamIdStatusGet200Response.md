@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ApiV4ContentFlaggingTeamTeamIdStatusGet200Response
+# Mattermost.Net.Model.ApiV4ContentFlaggingTeamTeamIdStatusGet200Response
 
 ## Properties
 

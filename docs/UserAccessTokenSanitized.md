@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserAccessTokenSanitized
+# Mattermost.Net.Model.UserAccessTokenSanitized
 
 ## Properties
 

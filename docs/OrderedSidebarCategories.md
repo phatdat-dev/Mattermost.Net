@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OrderedSidebarCategories
+# Mattermost.Net.Model.OrderedSidebarCategories
 List of user's categories with their channels
 
 ## Properties

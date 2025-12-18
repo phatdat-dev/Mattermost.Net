@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CELExpression
+# Mattermost.Net.Model.CELExpression
 
 ## Properties
 

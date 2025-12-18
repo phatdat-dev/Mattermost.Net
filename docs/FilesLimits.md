@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.FilesLimits
+# Mattermost.Net.Model.FilesLimits
 
 ## Properties
 

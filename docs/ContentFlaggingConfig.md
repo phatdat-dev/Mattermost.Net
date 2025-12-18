@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ContentFlaggingConfig
+# Mattermost.Net.Model.ContentFlaggingConfig
 
 ## Properties
 

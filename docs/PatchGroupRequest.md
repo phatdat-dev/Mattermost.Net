@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PatchGroupRequest
+# Mattermost.Net.Model.PatchGroupRequest
 
 ## Properties
 

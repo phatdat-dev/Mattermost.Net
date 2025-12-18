@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PreviewModalContentData
+# Mattermost.Net.Model.PreviewModalContentData
 
 ## Properties
 

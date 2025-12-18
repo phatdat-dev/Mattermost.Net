@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphArticle
+# Mattermost.Net.Model.OpenGraphArticle
 Article object used in OpenGraph metadata of a webpage, if type is article
 
 ## Properties

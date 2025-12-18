@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.DataRetentionPolicyWithTeamAndChannelCounts
+# Mattermost.Net.Model.DataRetentionPolicyWithTeamAndChannelCounts
 
 ## Properties
 

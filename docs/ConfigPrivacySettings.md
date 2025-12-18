@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigPrivacySettings
+# Mattermost.Net.Model.ConfigPrivacySettings
 
 ## Properties
 

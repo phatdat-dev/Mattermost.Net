@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PaymentSetupIntent
+# Mattermost.Net.Model.PaymentSetupIntent
 
 ## Properties
 

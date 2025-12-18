@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PatchCPAValuesRequestInner
+# Mattermost.Net.Model.PatchCPAValuesRequestInner
 
 ## Properties
 

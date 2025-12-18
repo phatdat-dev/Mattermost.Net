@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateUploadRequest
+# Mattermost.Net.Model.CreateUploadRequest
 
 ## Properties
 

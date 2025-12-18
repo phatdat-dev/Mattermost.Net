@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateJobRequest
+# Mattermost.Net.Model.CreateJobRequest
 
 ## Properties
 

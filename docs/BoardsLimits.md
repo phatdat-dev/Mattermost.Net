@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.BoardsLimits
+# Mattermost.Net.Model.BoardsLimits
 
 ## Properties
 

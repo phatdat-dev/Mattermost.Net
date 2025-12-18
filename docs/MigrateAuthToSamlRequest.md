@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MigrateAuthToSamlRequest
+# Mattermost.Net.Model.MigrateAuthToSamlRequest
 
 ## Properties
 

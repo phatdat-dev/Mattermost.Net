@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraph
+# Mattermost.Net.Model.OpenGraph
 OpenGraph metadata of a webpage
 
 ## Properties

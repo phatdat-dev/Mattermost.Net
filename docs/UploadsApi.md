@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.UploadsApi
+# Mattermost.Net.Api.UploadsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -21,9 +21,9 @@ Creates a new upload session.  __Minimum server version__: 5.28 ##### Permission
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -124,9 +124,9 @@ Gets an upload session that has been previously created.  ##### Permissions Must
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -222,9 +222,9 @@ Starts or resumes a file upload.   To resume an existing (incomplete) upload, da
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

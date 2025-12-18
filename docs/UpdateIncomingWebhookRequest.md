@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateIncomingWebhookRequest
+# Mattermost.Net.Model.UpdateIncomingWebhookRequest
 
 ## Properties
 

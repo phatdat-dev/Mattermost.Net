@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.ElasticsearchApi
+# Mattermost.Net.Api.ElasticsearchApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Deletes all Elasticsearch indexes and their contents. After calling this endpoin
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -115,9 +115,9 @@ Test the current Elasticsearch configuration to see if the Elasticsearch server 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

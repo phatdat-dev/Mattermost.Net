@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetLoginTypeRequest
+# Mattermost.Net.Model.GetLoginTypeRequest
 
 ## Properties
 

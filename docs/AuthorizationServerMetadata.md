@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AuthorizationServerMetadata
+# Mattermost.Net.Model.AuthorizationServerMetadata
 OAuth 2.0 Authorization Server Metadata as defined in RFC 8414
 
 ## Properties

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EventTargetMapping
+# Mattermost.Net.Model.EventTargetMapping
 
 ## Properties
 

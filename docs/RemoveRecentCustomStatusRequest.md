@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RemoveRecentCustomStatusRequest
+# Mattermost.Net.Model.RemoveRecentCustomStatusRequest
 
 ## Properties
 

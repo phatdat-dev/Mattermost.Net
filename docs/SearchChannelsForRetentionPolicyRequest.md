@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchChannelsForRetentionPolicyRequest
+# Mattermost.Net.Model.SearchChannelsForRetentionPolicyRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.TestSiteURLRequest
+# Mattermost.Net.Model.TestSiteURLRequest
 
 ## Properties
 

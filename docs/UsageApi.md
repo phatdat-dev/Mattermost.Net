@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.UsageApi
+# Mattermost.Net.Api.UsageApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -20,9 +20,9 @@ Retrieve rounded off total no. of posts for this instance. Example: returns 4000
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -115,9 +115,9 @@ Get the total file storage usage for the instance in bytes rounded down to the m
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

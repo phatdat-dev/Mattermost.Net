@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RelationalIntegrityCheckData
+# Mattermost.Net.Model.RelationalIntegrityCheckData
 an object containing the results of a relational integrity check.
 
 ## Properties

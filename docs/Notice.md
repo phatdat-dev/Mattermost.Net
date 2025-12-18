@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Notice
+# Mattermost.Net.Model.Notice
 
 ## Properties
 

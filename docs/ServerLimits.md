@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ServerLimits
+# Mattermost.Net.Model.ServerLimits
 
 ## Properties
 

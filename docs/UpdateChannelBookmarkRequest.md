@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateChannelBookmarkRequest
+# Mattermost.Net.Model.UpdateChannelBookmarkRequest
 
 ## Properties
 

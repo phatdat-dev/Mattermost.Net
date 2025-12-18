@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SystemStatusResponse
+# Mattermost.Net.Model.SystemStatusResponse
 
 ## Properties
 

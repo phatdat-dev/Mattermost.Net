@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePlaybook201Response
+# Mattermost.Net.Model.CreatePlaybook201Response
 
 ## Properties
 

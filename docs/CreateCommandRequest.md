@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateCommandRequest
+# Mattermost.Net.Model.CreateCommandRequest
 
 ## Properties
 

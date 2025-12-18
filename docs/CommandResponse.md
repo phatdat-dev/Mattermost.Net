@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CommandResponse
+# Mattermost.Net.Model.CommandResponse
 
 ## Properties
 

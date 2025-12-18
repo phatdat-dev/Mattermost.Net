@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Reaction
+# Mattermost.Net.Model.Reaction
 
 ## Properties
 

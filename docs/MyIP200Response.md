@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MyIP200Response
+# Mattermost.Net.Model.MyIP200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PushNotification
+# Mattermost.Net.Model.PushNotification
 
 ## Properties
 

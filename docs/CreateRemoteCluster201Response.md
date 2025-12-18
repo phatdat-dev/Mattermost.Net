@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreateRemoteCluster201Response
+# Mattermost.Net.Model.CreateRemoteCluster201Response
 
 ## Properties
 

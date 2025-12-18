@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelMemberWithTeamData
+# Mattermost.Net.Model.ChannelMemberWithTeamData
 
 ## Properties
 

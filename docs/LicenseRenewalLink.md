@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LicenseRenewalLink
+# Mattermost.Net.Model.LicenseRenewalLink
 
 ## Properties
 

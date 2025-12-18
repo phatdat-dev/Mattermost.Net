@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LoginSSOCodeExchange200Response
+# Mattermost.Net.Model.LoginSSOCodeExchange200Response
 
 ## Properties
 

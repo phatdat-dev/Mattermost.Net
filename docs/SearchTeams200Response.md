@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchTeams200Response
+# Mattermost.Net.Model.SearchTeams200Response
 
 ## Properties
 

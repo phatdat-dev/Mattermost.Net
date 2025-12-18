@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.BrandApi
+# Mattermost.Net.Api.BrandApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -21,9 +21,9 @@ Deletes the previously uploaded brand image. Returns 404 if no brand image has b
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -117,9 +117,9 @@ Get the previously uploaded brand image. Returns 404 if no brand image has been 
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -212,9 +212,9 @@ Uploads a brand image. ##### Permissions Must have `manage_system` permission.
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

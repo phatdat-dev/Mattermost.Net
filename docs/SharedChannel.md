@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SharedChannel
+# Mattermost.Net.Model.SharedChannel
 
 ## Properties
 

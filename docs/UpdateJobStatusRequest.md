@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateJobStatusRequest
+# Mattermost.Net.Model.UpdateJobStatusRequest
 
 ## Properties
 

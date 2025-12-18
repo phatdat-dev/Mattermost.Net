@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AddChecklistItemRequest
+# Mattermost.Net.Model.AddChecklistItemRequest
 
 ## Properties
 

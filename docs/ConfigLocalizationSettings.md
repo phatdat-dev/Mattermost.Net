@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigLocalizationSettings
+# Mattermost.Net.Model.ConfigLocalizationSettings
 
 ## Properties
 

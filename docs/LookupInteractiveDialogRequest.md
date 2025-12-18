@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LookupInteractiveDialogRequest
+# Mattermost.Net.Model.LookupInteractiveDialogRequest
 
 ## Properties
 

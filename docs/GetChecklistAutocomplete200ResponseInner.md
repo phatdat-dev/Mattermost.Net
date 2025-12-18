@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetChecklistAutocomplete200ResponseInner
+# Mattermost.Net.Model.GetChecklistAutocomplete200ResponseInner
 
 ## Properties
 

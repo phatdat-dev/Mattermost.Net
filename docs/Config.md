@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Config
+# Mattermost.Net.Model.Config
 
 ## Properties
 

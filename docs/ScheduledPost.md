@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ScheduledPost
+# Mattermost.Net.Model.ScheduledPost
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.MessageDescriptor
+# Mattermost.Net.Model.MessageDescriptor
 
 ## Properties
 

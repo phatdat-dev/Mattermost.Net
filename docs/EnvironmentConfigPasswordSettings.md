@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigPasswordSettings
+# Mattermost.Net.Model.EnvironmentConfigPasswordSettings
 
 ## Properties
 

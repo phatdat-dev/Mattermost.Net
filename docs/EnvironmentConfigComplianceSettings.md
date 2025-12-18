@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigComplianceSettings
+# Mattermost.Net.Model.EnvironmentConfigComplianceSettings
 
 ## Properties
 

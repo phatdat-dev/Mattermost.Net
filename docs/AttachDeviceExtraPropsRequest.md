@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AttachDeviceExtraPropsRequest
+# Mattermost.Net.Model.AttachDeviceExtraPropsRequest
 
 ## Properties
 

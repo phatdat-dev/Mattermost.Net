@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ServicesResponse
+# Mattermost.Net.Model.ServicesResponse
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserNotifyProps
+# Mattermost.Net.Model.UserNotifyProps
 
 ## Properties
 

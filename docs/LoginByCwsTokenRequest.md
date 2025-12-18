@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LoginByCwsTokenRequest
+# Mattermost.Net.Model.LoginByCwsTokenRequest
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ItemSetAssigneeRequest
+# Mattermost.Net.Model.ItemSetAssigneeRequest
 
 ## Properties
 

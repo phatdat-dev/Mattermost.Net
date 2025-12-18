@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.CreatePlaybookRunFromDialogRequestSubmission
+# Mattermost.Net.Model.CreatePlaybookRunFromDialogRequestSubmission
 Map of the dialog fields to their values
 
 ## Properties

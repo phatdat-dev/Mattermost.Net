@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SearchTeamsForRetentionPolicyRequest
+# Mattermost.Net.Model.SearchTeamsForRetentionPolicyRequest
 
 ## Properties
 

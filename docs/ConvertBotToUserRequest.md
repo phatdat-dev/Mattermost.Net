@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConvertBotToUserRequest
+# Mattermost.Net.Model.ConvertBotToUserRequest
 
 ## Properties
 

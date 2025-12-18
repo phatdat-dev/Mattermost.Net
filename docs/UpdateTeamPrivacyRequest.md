@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateTeamPrivacyRequest
+# Mattermost.Net.Model.UpdateTeamPrivacyRequest
 
 ## Properties
 

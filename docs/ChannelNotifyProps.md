@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelNotifyProps
+# Mattermost.Net.Model.ChannelNotifyProps
 
 ## Properties
 

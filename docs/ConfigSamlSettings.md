@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigSamlSettings
+# Mattermost.Net.Model.ConfigSamlSettings
 
 ## Properties
 

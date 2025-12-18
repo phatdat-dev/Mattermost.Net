@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConditionList
+# Mattermost.Net.Model.ConditionList
 
 ## Properties
 

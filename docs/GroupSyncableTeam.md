@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GroupSyncableTeam
+# Mattermost.Net.Model.GroupSyncableTeam
 
 ## Properties
 

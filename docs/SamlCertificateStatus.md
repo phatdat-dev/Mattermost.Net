@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SamlCertificateStatus
+# Mattermost.Net.Model.SamlCertificateStatus
 
 ## Properties
 

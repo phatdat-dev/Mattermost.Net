@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChangeOwnerRequest
+# Mattermost.Net.Model.ChangeOwnerRequest
 
 ## Properties
 

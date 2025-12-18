@@ -1,4 +1,4 @@
-# MattermostClient.Net.Api.IntegrationActionsApi
+# Mattermost.Net.Api.IntegrationActionsApi
 
 All URIs are relative to *http://localhost:8065*
 
@@ -21,9 +21,9 @@ Endpoint used by the Mattermost clients to lookup dynamic dialog elements. See h
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -122,9 +122,9 @@ Open an interactive dialog using a trigger ID provided by a slash command, or so
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {
@@ -221,9 +221,9 @@ Endpoint used by the Mattermost clients to submit a dialog. See https://docs.mat
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net.Http;
-using MattermostClient.Net.Api;
-using MattermostClient.Net.Client;
-using MattermostClient.Net.Model;
+using Mattermost.Net.Api;
+using Mattermost.Net.Client;
+using Mattermost.Net.Model;
 
 namespace Example
 {

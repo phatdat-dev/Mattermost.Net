@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.SendVerificationEmailRequest
+# Mattermost.Net.Model.SendVerificationEmailRequest
 
 ## Properties
 

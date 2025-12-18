@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ConfigSqlSettings
+# Mattermost.Net.Model.ConfigSqlSettings
 
 ## Properties
 

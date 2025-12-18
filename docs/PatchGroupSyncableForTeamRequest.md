@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PatchGroupSyncableForTeamRequest
+# Mattermost.Net.Model.PatchGroupSyncableForTeamRequest
 
 ## Properties
 

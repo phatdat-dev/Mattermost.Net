@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PlaybookAutofollows
+# Mattermost.Net.Model.PlaybookAutofollows
 
 ## Properties
 

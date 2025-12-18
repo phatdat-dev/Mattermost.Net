@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PluginManifestBackend
+# Mattermost.Net.Model.PluginManifestBackend
 Deprecated in Mattermost 5.2 release.
 
 ## Properties

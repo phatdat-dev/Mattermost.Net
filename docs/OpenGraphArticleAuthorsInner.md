@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.OpenGraphArticleAuthorsInner
+# Mattermost.Net.Model.OpenGraphArticleAuthorsInner
 
 ## Properties
 

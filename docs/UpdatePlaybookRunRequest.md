@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdatePlaybookRunRequest
+# Mattermost.Net.Model.UpdatePlaybookRunRequest
 
 ## Properties
 

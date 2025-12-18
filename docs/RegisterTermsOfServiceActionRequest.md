@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RegisterTermsOfServiceActionRequest
+# Mattermost.Net.Model.RegisterTermsOfServiceActionRequest
 
 ## Properties
 

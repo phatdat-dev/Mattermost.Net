@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UpdateCloudCustomerRequest
+# Mattermost.Net.Model.UpdateCloudCustomerRequest
 
 ## Properties
 

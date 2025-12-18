@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ItemSetStateRequest
+# Mattermost.Net.Model.ItemSetStateRequest
 
 ## Properties
 

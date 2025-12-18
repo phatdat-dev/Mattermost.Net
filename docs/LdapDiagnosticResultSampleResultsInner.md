@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.LdapDiagnosticResultSampleResultsInner
+# Mattermost.Net.Model.LdapDiagnosticResultSampleResultsInner
 
 ## Properties
 

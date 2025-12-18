@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserThreads
+# Mattermost.Net.Model.UserThreads
 
 ## Properties
 

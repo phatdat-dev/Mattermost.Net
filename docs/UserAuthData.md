@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.UserAuthData
+# Mattermost.Net.Model.UserAuthData
 
 ## Properties
 

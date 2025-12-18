@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelUnreadAt
+# Mattermost.Net.Model.ChannelUnreadAt
 
 ## Properties
 

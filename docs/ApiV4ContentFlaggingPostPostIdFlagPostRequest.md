@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ApiV4ContentFlaggingPostPostIdFlagPostRequest
+# Mattermost.Net.Model.ApiV4ContentFlaggingPostPostIdFlagPostRequest
 
 ## Properties
 

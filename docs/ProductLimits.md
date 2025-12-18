@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ProductLimits
+# Mattermost.Net.Model.ProductLimits
 
 ## Properties
 

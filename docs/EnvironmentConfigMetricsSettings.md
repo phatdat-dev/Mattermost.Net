@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigMetricsSettings
+# Mattermost.Net.Model.EnvironmentConfigMetricsSettings
 
 ## Properties
 

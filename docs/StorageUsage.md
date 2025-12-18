@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.StorageUsage
+# Mattermost.Net.Model.StorageUsage
 
 ## Properties
 

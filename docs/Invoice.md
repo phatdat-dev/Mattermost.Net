@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Invoice
+# Mattermost.Net.Model.Invoice
 
 ## Properties
 

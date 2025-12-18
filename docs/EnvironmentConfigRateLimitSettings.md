@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.EnvironmentConfigRateLimitSettings
+# Mattermost.Net.Model.EnvironmentConfigRateLimitSettings
 
 ## Properties
 

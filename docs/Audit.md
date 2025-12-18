@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.Audit
+# Mattermost.Net.Model.Audit
 
 ## Properties
 

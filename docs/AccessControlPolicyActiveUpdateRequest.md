@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.AccessControlPolicyActiveUpdateRequest
+# Mattermost.Net.Model.AccessControlPolicyActiveUpdateRequest
 
 ## Properties
 

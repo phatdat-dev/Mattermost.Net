@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PaymentMethod
+# Mattermost.Net.Model.PaymentMethod
 
 ## Properties
 

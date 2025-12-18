@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetSamlMetadataFromIdpRequest
+# Mattermost.Net.Model.GetSamlMetadataFromIdpRequest
 
 ## Properties
 

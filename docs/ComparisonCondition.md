@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ComparisonCondition
+# Mattermost.Net.Model.ComparisonCondition
 
 ## Properties
 

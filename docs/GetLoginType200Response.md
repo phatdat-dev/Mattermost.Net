@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.GetLoginType200Response
+# Mattermost.Net.Model.GetLoginType200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PostAcknowledgement
+# Mattermost.Net.Model.PostAcknowledgement
 
 ## Properties
 

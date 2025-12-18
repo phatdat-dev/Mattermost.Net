@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ApiV4ContentFlaggingFlagConfigGet200Response
+# Mattermost.Net.Model.ApiV4ContentFlaggingFlagConfigGet200Response
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.ChannelMemberCountByGroup
+# Mattermost.Net.Model.ChannelMemberCountByGroup
 An object describing group member information in a channel
 
 ## Properties

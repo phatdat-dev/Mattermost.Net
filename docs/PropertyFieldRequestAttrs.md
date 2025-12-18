@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.PropertyFieldRequestAttrs
+# Mattermost.Net.Model.PropertyFieldRequestAttrs
 Additional attributes for the property field.
 
 ## Properties

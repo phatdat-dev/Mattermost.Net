@@ -1,4 +1,4 @@
-# MattermostClient.Net.Model.RewriteMessage200Response
+# Mattermost.Net.Model.RewriteMessage200Response
 
 ## Properties
 
